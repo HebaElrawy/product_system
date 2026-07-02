@@ -3,145 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Difference Between if and switch</title>
+    <title>Products list</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
        <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-
-    <section class="cards">
-
-    <div class="card if-card">
-        <h2>IF Statement</h2>
-
-        <div class="content">
-         
-
-
-
-<h3>Syntax</h3>
-
-<pre>
-if (condition1) {
-    // Runs if condition1 is true
-} else if (condition2) {
-    // Runs if condition1 is false AND condition2 is true
-} else {
-    // Runs if all previous conditions are false
-}
-</pre>
-
-<hr>
-
-<h3>Example</h3>
-
-<pre>
-var degree = 85;
-
-if (degree >= 90) {
-    console.log("Excellent");
-} else if (degree >= 80) {
-    console.log("Very Good");
-} else if (degree >= 70) {
-    console.log("Good");
-} else {
-    console.log("Fail");
-}
-</pre>
-
-<hr>
-
-<h3>When to Use?</h3>
-
-<ul>
-    <li>Ranges and Complex Logic: Use for conditions involving operators like <, >, AND (&&), or OR (||).</li>
-    <li>Different Data Types: Perfect when conditions depend on multiple variables or changing data types.</li>
-    <li>Boolean Checks: Ideal when the evaluation results in simply true or false.</li>
-</ul>
-
-
-
-<hr>
-
-<h3>Notes</h3>
-<p>if → Stops at the first true condition</p>
-
-
-
-        </div>
-
+<div class="d-flex flex-column align-items-center justify-content-center min-vh-100">
+    <h1 class="mb-4">Products list</h1>
+    <div class="input-group  d-flex  align-items-center justify-content-center">
+        <button class="btn btn-info" id="addProductButton" onclick="readProducts()">Show products</button>
+        <button class="btn btn-success" id="addProductButton" onclick="addProduct()">Add Product</button>
+        <button class="btn btn-warning" id="addProductButton" onclick="editProduct()">Edit Product</button>
+        <button class="btn btn-danger" id="addProductButton" onclick="deleteProduct()">Delete Product</button>
+        <button class="btn btn-primary" id="addProductButton" onclick="resetProducts()">Reset Product</button>
     </div>
-
-    <div class="card switch-card">
-        <h2>Switch Statement</h2>
-
-   
-        <div class="content">
-
-
-
-<h3>Syntax</h3>
-
-<pre>
-switch (expression) {
-    case value1:
-        // Code runs if expression === value1
-        break; // Exits the switch block
-    case value2:
-        // Code runs if expression === value2
-        break;
-    default:
-        // Code runs if no cases match
-}
-</pre>
-
-<hr>
-
-<h3>Example</h3>
-
-<pre>
-var day = "Friday";
-
-switch (day) {
-    case "Saturday":
-        console.log("Weekend");
-        break;
-
-    case "Friday":
-        console.log("Holiday");
-        break;
-
-    case "Sunday":
-        console.log("Work");
-        break;
-
-    default:
-        console.log("Unknown Day");
-}
-</pre>
-
-<hr>
-
-<h3>When to Use?</h3>
-
-<ul>
-    <li>Discrete Constant Values: Best when matching a single variable against fixed, literal values (e.g., Enums, exact integers, or Strings).</li>
-     <li>Cleanliness (Many Options): Recommended when you have more than 3-5 distinct conditions. It prevents deep nesting (often called "arrow code").</li>
-      <li>Performance: Compilers frequently use "jump tables" for switch statements, making them significantly faster when there are many cases.</li>
-</ul>
-
-
-<hr>
-
-<h3>Notes</h3>
-<p>switch → Stops only when it finds break, return, or reaches the end of the switch.</p>
-
-        </div>
-        </div>
-
-    </div>
-
-</section>
- <script src="script.js"></script>
+ 
+ <script src="products.js"></script>
 
 </body>
 </html>
